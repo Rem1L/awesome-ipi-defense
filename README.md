@@ -40,6 +40,10 @@ A curated collection of research papers on defending Large Language Model (LLM) 
 - **[Zero-Shot Embedding Drift Detection: A Lightweight Defense Against Prompt Injections in LLMs](https://arxiv.org/abs/2601.12359)** (2026) `D2` `indirect` `inference-layer`
   Detects prompt injections by measuring semantic drift in embeddings without task-specific training.
 
+- **[Behavioral Canarying for Prompt Injection: Powerless Model Probes with Explicit Coverage Semantics](https://doi.org/10.5281/zenodo.21820059)** (2026) `D2` `indirect` `input-layer`
+  Design note: exposes a tool-less LLM probe to untrusted input, checks its response for signs of compromise, and records failed or skipped checks separately from clean results; reports no evaluation.
+  *Authors: Rolando Bosch — Zenodo (technical note, v1.0.1)*
+
 - **[Recursive language models for jailbreak detection: a procedural defense for tool-augmented agents](https://arxiv.org/abs/2602.16520)** (2026) `D3` `indirect,multi-agent` `inference-layer`
   Hierarchical LLM calls for multi-level jailbreak detection in tool-augmented agent systems.
 
@@ -340,6 +344,10 @@ A curated collection of research papers on defending Large Language Model (LLM) 
 
 - **[Zero-Shot Embedding Drift Detection: A Lightweight Defense Against Prompt Injections in LLMs](https://arxiv.org/abs/2601.12359)** (2026) `D2` `indirect` `inference-layer`
   Detects prompt injections by measuring semantic drift in embeddings without task-specific training.
+
+- **[Behavioral Canarying for Prompt Injection: Powerless Model Probes with Explicit Coverage Semantics](https://doi.org/10.5281/zenodo.21820059)** (2026) `D2` `indirect` `input-layer`
+  Design note: exposes a tool-less LLM probe to untrusted input, checks its response for signs of compromise, and records failed or skipped checks separately from clean results; reports no evaluation.
+  *Authors: Rolando Bosch — Zenodo (technical note, v1.0.1)*
 
 - **[Adaptive Multi-Layer Framework for Detecting and Mitigating Prompt Injection Attacks in Large Language Models](https://arxiv.org/abs/2504.11358)** (2025) `D2,D3` `direct,indirect` `input-layer,inference-layer,output-layer`
   Multi-layer adaptive framework combining detection and guardrails at multiple pipeline stages.

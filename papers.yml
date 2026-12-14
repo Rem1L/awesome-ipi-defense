@@ -196,6 +196,18 @@
   tags: ["embedding", "drift-detection", "zero-shot", "lightweight"]
   summary: "Detects prompt injections by measuring semantic drift in embeddings without task-specific training"
 
+- id: bosch-behavioral-canarying-2026
+  title: "Behavioral Canarying for Prompt Injection: Powerless Model Probes with Explicit Coverage Semantics"
+  authors: ["Rolando Bosch"]
+  year: 2026
+  venue: "Zenodo (technical note, v1.0.1)"
+  doi: "10.5281/zenodo.21820059"
+  defense_type: ["D2-detection"]
+  threat_model: ["indirect"]
+  deploy_location: ["input-layer"]
+  tags: ["canary-model", "behavioral-detection", "coverage-reporting", "no-evaluation"]
+  summary: "Design note: exposes a tool-less LLM probe to untrusted input, checks its response for signs of compromise, and records failed or skipped checks separately from clean results; reports no evaluation"
+
 - id: classifier-detection-2025
   title: "Detecting Prompt Injection Attacks Against Application Using Classifiers"
   year: 2025
